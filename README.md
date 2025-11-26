@@ -230,8 +230,7 @@ Body (multipart/form-data):
 
 ### API Documentation
 
-Interactive API documentation available at:
-- Swagger UI: http://localhost:8000/api/docs/
+Interactive API documentation available in the file API_DOCUMENTATION.md
 
 ## User Roles
 
@@ -345,11 +344,5 @@ User.objects.create_user(username='finance1', password='pass123', role='finance'
 - Configure OpenAI API key for advanced features
 - Check file upload permissions
 
-## License
 
-This project is created for assessment purposes.
-
-## Contact
-
-For questions or issues, please contact the development team.
 
